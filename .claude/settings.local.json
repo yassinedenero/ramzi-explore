@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm install:*)",
+      "Bash(npm install:*)",
+      "Bash(open /Users/yassine/Downloads/ramzi-exportition_2.html)",
+      "Bash(docker --version)",
+      "Bash(open /Applications/Docker.app)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker ps:*)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker start:*)",
+      "WebFetch(domain:vm-sf3ghir7kdob4ipzb60rh2.vusercontent.net)",
+      "Bash(open \"https://vm-sf3ghir7kdob4ipzb60rh2.vusercontent.net/cars\")",
+      "Bash(unzip -q b_6Fth2d42BmY.zip -d b_6Fth2d42BmY)",
+      "Bash(docker exec:*)",
+      "Bash(python3 -c \" import sys, sqlite3, json, tempfile, os data = sys.stdin.buffer.read\\(\\) tmp = '/tmp/n8n_read.sqlite' with open\\(tmp, 'wb'\\) as f: f.write\\(data\\) conn = sqlite3.connect\\(tmp\\) rows = conn.execute\\(\\\\\"SELECT id, name, active FROM workflow_entity\\\\\"\\).fetchall\\(\\) for r in rows: print\\(r\\) conn.close\\(\\) \")",
+      "Bash(python3 -c \" import sys, sqlite3 data = sys.stdin.buffer.read\\(\\) tmp = '/tmp/n8n_read.sqlite' with open\\(tmp, 'wb'\\) as f: f.write\\(data\\) conn = sqlite3.connect\\(tmp\\) rows = conn.execute\\(\\\\\"SELECT id, name, active FROM workflow_entity\\\\\"\\).fetchall\\(\\) for r in rows: print\\(r\\) conn.close\\(\\) \")",
+      "Bash(python3 -c ':*)",
+      "Bash(python3 -c \" import sys, sqlite3, json data = sys.stdin.buffer.read\\(\\) tmp = '/tmp/n8n_read.sqlite' with open\\(tmp, 'wb'\\) as f: f.write\\(data\\) conn = sqlite3.connect\\(tmp\\) row = conn.execute\\(\\\\\"SELECT nodes, connections, settings FROM workflow_entity WHERE id='CarsAPI001'\\\\\"\\).fetchone\\(\\) print\\(json.dumps\\({'nodes': json.loads\\(row[0]\\), 'connections': json.loads\\(row[1]\\), 'settings': json.loads\\(row[2] or '{}'\\)}, indent=2\\)\\) conn.close\\(\\) \")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(f'OK — {len\\(d\\)} cars'\\)\")",
+      "Bash(curl -s -X POST http://localhost:5678/webhook/cars/update -H 'Content-Type: application/json' -d '{\"name\":\"Skoda Octavia\",\"price\":13700,\"km\":10000,\"year\":2026,\"fuel\":\"diesel\",\"imageUrl\":\"/uploads/skoda.avif\",\"whatsappMsg\":\"\",\"status\":\"available\"}')",
+      "Bash(python3 -c \"import sys,json; cars=json.load\\(sys.stdin\\); [print\\(c.get\\('name'\\), '|', c.get\\('imageUrl',''\\)\\) for c in cars]\")",
+      "Bash(curl -sv -X POST http://localhost:5678/webhook/cars/update -H 'Content-Type: application/json' -d '{\"name\":\"Skoda Octavia\",\"price\":13700,\"km\":10000,\"year\":2026,\"fuel\":\"diesel\",\"imageUrl\":\"/uploads/skoda.avif\",\"whatsappMsg\":\"\",\"status\":\"available\"}')",
+      "Bash(curl -s \"http://localhost:5678/api/v1/executions?workflowId=CarsAPI001&limit=3\" -H \"Accept: application/json\")",
+      "Bash(python3 -c \" import sys, json d = json.load\\(sys.stdin\\) for e in d.get\\('data', []\\): print\\(e.get\\('status'\\), e.get\\('startedAt'\\), e.get\\('stoppedAt'\\)\\) \")",
+      "Bash(sw_vers)",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Read(//Applications/**)",
+      "Bash(gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

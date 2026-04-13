@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker logs:*)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker run:*)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker inspect:*)",
+      "Bash(python3 -c ':*)",
+      "Bash(/Applications/Docker.app/Contents/Resources/bin/docker stop:*)",
+      "Bash(curl -s -o /dev/null -w \"website: %{http_code}\" http://localhost:3000)",
+      "Bash(export PATH=\"$PATH:/usr/local/bin:/opt/homebrew/bin:$HOME/.local/share/pnpm:$HOME/Library/pnpm:/usr/local/lib/nodejs/bin\")",
+      "Bash(pnpm --version)",
+      "Bash(/usr/local/lib/node_modules/corepack/shims/pnpm install:*)",
+      "Bash(/usr/local/lib/node_modules/corepack/shims/pnpm dev:*)",
+      "Bash(open -a \"Visual Studio Code\" --args --open-url \"vscode://vscode.simplewebview?url=http://localhost:3000\")",
+      "Bash(osascript -e 'tell application \"Visual Studio Code\" to activate')",
+      "Bash(code --open-url \"vscode://vscode.simplewebview/http://localhost:3000\")",
+      "WebFetch(domain:localhost)"
+    ]
+  }
+}
